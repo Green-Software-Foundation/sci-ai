@@ -43,7 +43,7 @@ T.1
 **functional unit**
 quantified performance characteristic of an AI system that serves as the reference unit for carbon intensity calculation
 
-Note 1 to entry: This definition adapts the functional unit (R) specified in ISO/IEC 21031:2024, Clause [number to be confirmed], to AI-specific reference units.
+Note 1 to entry: This definition adapts the functional unit (R) specified in ISO/IEC 21031:2024, Clause 8, to AI-specific reference units.
 
 T.2
 **SCI consumer**
