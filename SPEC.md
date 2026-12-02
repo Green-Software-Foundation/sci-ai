@@ -55,6 +55,8 @@ persona (T.4) that develops, trains, fine-tunes, retrains, deploys or retires an
 
 Note 1 to entry: The same organization can act as both an SCI consumer and an SCI provider.
 
+Note 2 to entry: The terms "SCI consumer" and "SCI provider" denote personas defined for carbon accounting purposes in this document. They are distinct from the AI stakeholder roles defined in ISO/IEC 22989:2022.
+
 T.4
 **persona**
 category of entity, defined by its sphere of control over the carbon emissions of an AI system, for which a distinct software boundary is specified
@@ -87,7 +89,9 @@ Note 1 to entry: In AI, a premise is either a fact, a rule, a model, a feature o
 
 Note 2 to entry: The term "inference" refers both to the process and its result.
 
-[SOURCE: ISO/IEC 22989:2022, 3.1.17]
+Note 3 to entry: In this document, inference denotes the execution of a trained AI model to produce predictions or outputs from input data, and serves as a countable reference unit for carbon intensity calculation.
+
+[SOURCE: ISO/IEC 22989:2022, 3.1.17, modified — Note 3 to entry added.]
 
 T.10
 **token**
