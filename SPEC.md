@@ -149,10 +149,7 @@ For the purposes of this document, the following symbols and abbreviated terms a
 |---|---|
 | AI | artificial intelligence |
 | API | application programming interface |
-| CER | Certified Emission Reduction |
 | CO₂e | carbon dioxide equivalent |
-| EAC | electricity attribute certificate |
-| ERU | Emission Reduction Unit |
 | FinOps | financial operations |
 | FLOP | floating-point operation |
 | LLM | large language model |
@@ -161,7 +158,6 @@ For the purposes of this document, the following symbols and abbreviated terms a
 | OCR | optical character recognition |
 | PPA | power purchase agreement |
 | REC | renewable energy credit |
-| RMU | Removal Unit |
 | SBTi | Science Based Targets initiative |
 | SCI | Software Carbon Intensity |
 | UX | user experience |
@@ -364,6 +360,7 @@ NOTE   These exclusions apply equally to consumer and provider SCI calculations.
 The AI system types addressed by this document are grouped as follows. The groupings are illustrative.
 
 ### A.1 AI paradigms (foundational approaches)
+
 - Machine learning (ML)
   - Supervised learning
   - Unsupervised learning
