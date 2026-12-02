@@ -353,7 +353,7 @@ The exclusions specified in ISO/IEC 21031:2024 apply to this document. An SCI fo
 
 NOTE   These exclusions apply equally to consumer and provider SCI calculations. For example, an SCI provider's use of PPAs or RECs to claim clean energy sourcing for model training does not reduce the provider SCI score; only genuine reductions in energy consumption, hardware footprint, or grid carbon intensity do.
 
-NOTE   These exclusions apply equally to consumer and provider SCI calculations. …
+NOTE   These exclusions apply equally to consumer and provider SCI calculations. For example, an SCI provider's use of PPAs or RECs to claim clean energy sourcing for model training does not reduce the provider SCI score; only genuine reductions in energy consumption, hardware footprint, or grid carbon intensity do.
 
 ## Annex A (informative) AI system types
 
