@@ -168,7 +168,7 @@ The inception stage involves defining the AI problem, assessing whether AI is th
 
 ### Design and development
 
-The design and development stage includes data collection from various sources, preprocessing (cleaning and normalizing), generating synthetic data when appropriate to reduce the need for excessive data collection, model selection, feature engineering, distributed training setup, model training (including, but not limited to, pre-training, mid-training and post-training), evaluation metric definition
+The design and development stage includes data collection from various sources, preprocessing (cleaning and normalizing), generating synthetic data when appropriate to reduce the need for excessive data collection, model selection, feature engineering, distributed training setup, model training (including, but not limited to, pre-training, mid-training and post-training), evaluation metric definition, resource allocation, benchmarking, and computational resource optimization.
 
 ### Deployment
 
