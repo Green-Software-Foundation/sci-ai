@@ -356,6 +356,9 @@ EXAMPLE   An organization training a language model might report:
 The exclusions specified in ISO/IEC 21031:2024 apply to this document. An SCI for AI score shall not be reduced through offsets or other market-based measures (T.15); only actions that eliminate emissions reduce a consumer or provider SCI score, consistent with the mitigation hierarchy set out in [1].
 
 NOTE   These exclusions apply equally to consumer and provider SCI calculations. For example, an SCI provider's use of PPAs or RECs to claim clean energy sourcing for model training does not reduce the provider SCI score; only genuine reductions in energy consumption, hardware footprint, or grid carbon intensity do.
+
+## Annex A (informative) AI system types
+
 ## Annex A (informative) AI system types
 
 The AI system types addressed by this document are grouped as follows. The groupings are illustrative.
