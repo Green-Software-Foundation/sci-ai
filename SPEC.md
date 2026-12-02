@@ -342,9 +342,7 @@ SCI providers shall state:
 
 SCI providers should also state any strategies, assumptions, or methodologies that are potentially valuable for others to adopt.
 
-NOTE 1   Examples of gross values are total parameters in the model, total tokens in a raw dataset, or total theoretical FLOPs. Examples of effective values are active parameters used per inference (for sparse models), deduplicated or curated tokens, or utilized FLOPs during computation.
-
-NOTE 2   Reporting effective values gives a more realistic picture of efficiency by recognizing carbon savings from optimizations such as pruning, deduplication, or sparse activations.
+NOTE   Reporting effective values gives a more realistic picture of efficiency by recognizing carbon savings from optimizations such as pruning, deduplication, or sparse activations.
 
 SCI providers may report multiple functional units where feasible, to give a comprehensive view of efficiency across compute, data, and model design dimensions.
 
