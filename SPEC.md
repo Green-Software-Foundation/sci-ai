@@ -47,13 +47,13 @@ Note 1 to entry: This definition adapts the functional unit (R) specified in ISO
 
 T.2
 **SCI consumer**
-entity that integrates an AI model into an AI system, or uses an AI system during its operation and monitoring stage
+persona (T.4) that integrates an AI model into an AI system, or uses an AI system during its operation and monitoring stage
 
 T.3
 **SCI provider**
-entity that develops, trains, fine-tunes, retrains, deploys or retires an AI model
+persona (T.4) that develops, trains, fine-tunes, retrains, deploys or retires an AI model
 
-Note 1 to entry: An entity can act as both an SCI consumer and an SCI provider.
+Note 1 to entry: The same organization can act as both an SCI consumer and an SCI provider.
 
 T.4
 **persona**
