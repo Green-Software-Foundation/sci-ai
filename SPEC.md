@@ -353,26 +353,9 @@ EXAMPLE   An organization training a language model might report:
 
 ## Exclusions
 
-### General
-
-The focus of this document is elimination, not offsetting. One tonne of carbon eliminated from an AI system's operation is not equivalent to one tonne of carbon that has been offset. The preferable goal is to avoid emitting the carbon in the first place, rather than compensating for it after the fact, consistent with the mitigation hierarchy set out in [1].
-
-Only actions that eliminate emissions reduce a consumer or provider SCI score. An SCI for AI score shall not be reduced through carbon offsets, such as market-based measures.
-
-### Market-based measures
-
-Market-based measures (T.15) include, but are not limited to, the following:
-
-- carbon offsets or credits;
-- a Removal Unit (RMU);
-- an Emission Reduction Unit (ERU);
-- a Certified Emission Reduction (CER);
-- electricity attribute certificates (EACs);
-- power purchase agreements (PPAs);
-- renewable energy credits (RECs).
+The exclusions specified in ISO/IEC 21031:2024 apply to this document. An SCI for AI score shall not be reduced through offsets or other market-based measures (T.15); only actions that eliminate emissions reduce a consumer or provider SCI score, consistent with the mitigation hierarchy set out in [1].
 
 NOTE   These exclusions apply equally to consumer and provider SCI calculations. For example, an SCI provider's use of PPAs or RECs to claim clean energy sourcing for model training does not reduce the provider SCI score; only genuine reductions in energy consumption, hardware footprint, or grid carbon intensity do.
-
 ## Annex A (informative) AI system types
 
 The AI system types addressed by this document are grouped as follows. The groupings are illustrative.
