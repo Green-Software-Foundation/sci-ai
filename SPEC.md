@@ -318,7 +318,7 @@ NOTE   For an AI service that involves multiple model calls, tool invocations or
 
 Provider functional units apply only to AI systems that include a trained model. For AI systems that do not include a trained model, this document does not specify a provider SCI score.
 
-Table 2 lists representative provider functional units; it is not exhaustive. SCI providers shall use a functional unit from Table 2 or another functional unit that is clearly defined and measurable. Where another functional unit is used, its definition and calculation method shall be reported. The choice of functional unit should reflect the primary optimization focus of the SCI provider's model design, training strategy, or architecture. Each unit supports different efficiency objectives and carbon reduction strategies. Guidance on selecting a provider functional unit is given in Annex B.
+Provider functional units normalize the carbon emissions within the provider software boundary, including all emissions from AI model training calculated in accordance with the Design and development (provider) subclause. Table 2 lists representative provider functional units; it is not exhaustive. SCI providers shall use a functional unit from Table 2 or another functional unit that is clearly defined and measurable. Where another functional unit is used, its definition and calculation method shall be reported. The choice of functional unit should reflect the primary optimization focus of the SCI provider's model design, training strategy, or architecture. Each unit supports different efficiency objectives and carbon reduction strategies. Guidance on selecting a provider functional unit is given in Annex B.
 
 **Table 2 — Provider functional units and efficiency focus**
 
