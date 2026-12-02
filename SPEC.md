@@ -112,9 +112,13 @@ T.12
 **gross value**
 total quantity of a metric reported without adjustment for actual usage or contribution
 
+Note 1 to entry: Examples of gross values are total parameters in a model, total tokens in a raw dataset, or total theoretical FLOPs.
+
 T.13
 **effective value**
 quantity of a metric that reflects actual usage or meaningful contribution rather than an unadjusted total
+
+Note 1 to entry: Examples of effective values are active parameters used per inference (for sparse models), deduplicated or curated tokens, or utilized FLOPs during computation.
 
 T.14
 **agentic AI**
