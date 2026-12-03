@@ -286,9 +286,9 @@ This subclause applies only where this document permits the exclusion of emissio
 
 An emission source may be excluded when its omission would not change the reported SCI score to an extent that could influence decisions based on that score. The materiality assessment shall consider the estimated contribution of individual emission sources and the cumulative impact of all excluded sources within the applicable software boundary. The assessment shall be applied separately to the consumer and provider boundaries.
 
-The criteria used to assess materiality, including any quantitative thresholds applied, shall be reported. Emission sources excluded as not material shall be reported, together with their estimated emissions, the method used to estimate them, and the justification for their exclusion.
+The criteria used to assess materiality, including any quantitative thresholds applied, shall be reported, together with the justification for their selection. Emission sources excluded as not material shall be reported, together with their estimated emissions, the method used to estimate them, and the justification for their exclusion.
 
-NOTE   An example of quantitative criteria is a per-source threshold of 1 % of the total estimated emissions within the software boundary, with the combined emissions of all excluded sources not exceeding 5 % of that total.
+NOTE   In the absence of established quantitative materiality criteria applicable to the AI system being assessed, an example of quantitative criteria is a per-source threshold of 1 % of the total estimated emissions within the applicable software boundary, with the combined emissions of all excluded sources not exceeding 5 % of that total. For the purposes of this example, total estimated emissions include the estimated emissions of all sources within the applicable software boundary prior to materiality-based exclusions.
 
 ## Functional units
 
